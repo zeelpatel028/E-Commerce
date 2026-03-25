@@ -1,0 +1,34 @@
+================================================
+                BHARATIYA JANTA MART
+         Your Trusted E-Commerce Partner
+================================================
+Order ID: ORD16
+Date & Time: 2025-08-23 17:31:49
+Payment Method: Wallet
+------------------------------------------------
+Customer Name: customer
+Customer ID: CUST6
+Phone: 6391478520
+Address: CUSTO1236R
+------------------------------------------------
+Item Name           Qty   Price   Amount   Seller
+------------------------------------------------
+laptop              1    21000.0 21000.0   zeel
+cricket kit         2    1200.0  2400.0    zeel
+BOLL                40   30.0    1200.0    seller
+smart door          1    2001.0  2001.0    zeel
+books               1    350.0   350.0     zeel
+
+------------------------------------------------
+Subtotal: ₹26951.0
+------------------------------------------------
+Grand Total (INR): ₹26951.0
+------------------------------------------------
+Transaction ID: TXN16_1755950509934
+------------------------------------------------
+Notes: Delivery expected in 3-5 business days.
+------------------------------------------------
+Thank you for shopping with us! 
+Track your order at: www.bharatiyajantamart.com/track/ORD16
+Helpline: 1800-123-456
+================================================

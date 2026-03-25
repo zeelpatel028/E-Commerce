@@ -1,0 +1,31 @@
+================================================
+                BHARATIYA JANTA MART
+         Your Trusted E-Commerce Partner
+================================================
+Order ID: ORD14
+Date & Time: 2025-08-22 13:03:12
+Payment Method: Wallet
+------------------------------------------------
+Customer Name: customer-2
+Customer ID: CUST2
+Phone: 6987412350
+Address: customer ghare
+------------------------------------------------
+Item Name           Qty   Price   Amount   Seller
+------------------------------------------------
+books               2    350.0   700.0     zeel
+laptop              1    21000.0 21000.0   zeel
+
+------------------------------------------------
+Subtotal: ₹21700.0
+------------------------------------------------
+Grand Total (INR): ₹21700.0
+------------------------------------------------
+Transaction ID: TXN14_1755847992985
+------------------------------------------------
+Notes: Delivery expected in 3-5 business days.
+------------------------------------------------
+Thank you for shopping with us!
+Track your order at: www.bharatiyajantamart.com/track/ORD14
+Helpline: 1800-123-456
+================================================
